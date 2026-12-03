@@ -1,70 +1,70 @@
 country,interest
 United Kingdom,100
-United States,91
+United States,90
 Netherlands,84
-Germany,81
-Australia,79
-Ireland,78
+Australia,80
 Norway,77
-Canada,75
-New Zealand,74
-France,73
-Denmark,72
-Poland,67
-Sweden,65
-Austria,64
-Lithuania,63
-Belgium,62
-Finland,61
-Czechia,58
+Germany,77
+Ireland,76
+Canada,76
+France,72
+New Zealand,72
+Denmark,70
+Puerto Rico,64
+Sweden,63
+Poland,63
+Belgium,63
+Austria,62
+Lithuania,62
 Switzerland,57
-Romania,56
+Finland,57
+Romania,55
 Hungary,55
-Portugal,53
-Brazil,48
+Czechia,55
+Portugal,50
+Brazil,47
 Croatia,46
-Costa Rica,44
+Costa Rica,45
 Chile,44
-Spain,44
-Italy,43
+Spain,43
 Slovakia,43
-Serbia,40
-Mexico,40
-Bulgaria,36
-South Africa,35
+Italy,41
+Mexico,39
+Serbia,38
+South Africa,36
+Bulgaria,35
 Israel,35
-Dominican Republic,35
-Pakistan,34
-United Arab Emirates,33
+Dominican Republic,34
+Pakistan,33
 Argentina,33
-Greece,32
-Colombia,31
-Morocco,30
-Singapore,28
+Colombia,32
+United Arab Emirates,31
+Greece,30
+Morocco,29
+Singapore,29
 Algeria,27
 Türkiye,27
-Venezuela,25
 Philippines,25
+Venezuela,24
 Peru,22
-Iraq,22
-Ecuador,22
 Malaysia,21
+Iraq,21
+Ecuador,21
 Hong Kong,21
 Saudi Arabia,18
-Egypt,17
 India,16
-Russia,16
-Bangladesh,14
+Egypt,16
+Russia,15
+Bangladesh,13
 Ukraine,13
-Indonesia,12
 Nigeria,12
+Indonesia,12
 Iran,8
 Thailand,8
-South Korea,7
 Vietnam,7
+South Korea,6
 Japan,2
 Cocos (Keeling) Islands,0
-Comoros,0
 Central African Republic,0
 Chad,0
 Christmas Island,0
@@ -72,7 +72,7 @@ China,0
 Cameroon,0
 Cape Verde,0
 Caribbean Netherlands,0
-Cayman Islands,0
+Comoros,0
 Bosnia & Herzegovina,0
 British Virgin Islands,0
 British Indian Ocean Territory,0
@@ -88,7 +88,7 @@ Estonia,0
 El Salvador,0
 Côte d’Ivoire,0
 Djibouti,0
-Dominica,0
+Cayman Islands,0
 Cyprus,0
 Curaçao,0
 Cuba,0
@@ -153,27 +153,27 @@ Gibraltar,0
 Greenland,0
 Grenada,0
 Guadeloupe,0
+Dominica,0
 Nepal,0
-Nauru,0
 Namibia,0
-Myanmar (Burma),0
+Nauru,0
 Mozambique,0
 Montserrat,0
 Montenegro,0
-Mongolia,0
+Myanmar (Burma),0
 Mayotte,0
 Monaco,0
 Moldova,0
-Niue,0
+Micronesia,0
 Norfolk Island,0
 Niger,0
 Nicaragua,0
-Libya,0
+Mongolia,0
 Martinique,0
 Marshall Islands,0
 Mauritius,0
 Mauritania,0
-Micronesia,0
+Libya,0
 Liechtenstein,0
 Liberia,0
 Lebanon,0
@@ -189,12 +189,12 @@ San Marino,0
 Samoa,0
 Réunion,0
 Rwanda,0
-Puerto Rico,0
 Qatar,0
+Papua New Guinea,0
 Panama,0
 Pitcairn Islands,0
-Papua New Guinea,0
 Paraguay,0
+Niue,0
 North Macedonia,0
 North Korea,0
 Northern Mariana Islands,0
