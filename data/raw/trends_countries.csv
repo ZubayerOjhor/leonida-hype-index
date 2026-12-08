@@ -1,69 +1,69 @@
 country,interest
 United Kingdom,100
-United States,90
-Netherlands,84
-Australia,80
-Norway,77
-Germany,77
-Ireland,76
-Canada,76
-France,72
-New Zealand,72
-Denmark,70
+United States,92
+Netherlands,81
+Canada,78
+Australia,76
+Germany,75
+Norway,75
+New Zealand,74
+Ireland,72
+Denmark,69
+France,67
 Puerto Rico,64
-Sweden,63
-Poland,63
-Belgium,63
-Austria,62
-Lithuania,62
+Sweden,62
+Poland,60
+Belgium,60
+Austria,60
+Lithuania,58
 Switzerland,57
-Finland,57
-Romania,55
-Hungary,55
-Czechia,55
-Portugal,50
-Brazil,47
-Croatia,46
+Finland,55
+Czechia,53
+Hungary,52
+Romania,52
+Portugal,48
 Costa Rica,45
-Chile,44
-Spain,43
-Slovakia,43
-Italy,41
-Mexico,39
+Brazil,44
+Croatia,44
+Chile,43
+Slovakia,41
+Spain,40
+Italy,40
 Serbia,38
-South Africa,36
-Bulgaria,35
-Israel,35
-Dominican Republic,34
-Pakistan,33
-Argentina,33
-Colombia,32
-United Arab Emirates,31
-Greece,30
-Morocco,29
+Mexico,38
+Bulgaria,34
+Israel,33
+South Africa,33
+United Arab Emirates,32
+Dominican Republic,31
+Argentina,31
+Pakistan,29
 Singapore,29
-Algeria,27
-Türkiye,27
+Greece,29
+Colombia,28
+Morocco,27
+Türkiye,26
+Algeria,25
 Philippines,25
-Venezuela,24
-Peru,22
+Venezuela,23
+Peru,21
 Malaysia,21
-Iraq,21
-Ecuador,21
-Hong Kong,21
-Saudi Arabia,18
-India,16
+Iraq,20
+Ecuador,20
+Hong Kong,20
+Saudi Arabia,17
 Egypt,16
 Russia,15
+India,15
 Bangladesh,13
 Ukraine,13
-Nigeria,12
-Indonesia,12
+Nigeria,11
+Indonesia,11
 Iran,8
 Thailand,8
 Vietnam,7
 South Korea,6
-Japan,2
+Japan,1
 Cocos (Keeling) Islands,0
 Central African Republic,0
 Chad,0
@@ -78,7 +78,7 @@ British Virgin Islands,0
 British Indian Ocean Territory,0
 Falkland Islands (Islas Malvinas),0
 French Polynesia,0
-French Southern Territories,0
+French Southern and Antarctic Lands,0
 Ethiopia,0
 Eswatini,0
 Faroe Islands,0
@@ -140,7 +140,7 @@ Honduras,0
 Guatemala,0
 Guam,0
 Haiti,0
-Heard & McDonald Islands,0
+Heard Island & McDonald Islands,0
 Guinea-Bissau,0
 Guyana,0
 Fiji,0
@@ -207,7 +207,7 @@ Sri Lanka,0
 St. Barthélemy,0
 St. Lucia,0
 St. Martin,0
-St. Helena,0
+"St. Helena, Ascension & Tristan da Cunha",0
 St. Kitts & Nevis,0
 South Sudan,0
 Sierra Leone,0
