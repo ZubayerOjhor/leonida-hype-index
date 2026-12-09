@@ -1,60 +1,60 @@
 country,interest
 United Kingdom,100
-United States,92
-Netherlands,81
-Canada,78
-Australia,76
-Germany,75
+United States,94
+Netherlands,83
+Australia,78
+Germany,77
+Canada,77
+New Zealand,77
 Norway,75
-New Zealand,74
-Ireland,72
-Denmark,69
-France,67
-Puerto Rico,64
-Sweden,62
-Poland,60
-Belgium,60
-Austria,60
-Lithuania,58
-Switzerland,57
-Finland,55
-Czechia,53
-Hungary,52
-Romania,52
-Portugal,48
-Costa Rica,45
-Brazil,44
-Croatia,44
+Ireland,73
+France,68
+Denmark,67
+Puerto Rico,65
+Sweden,63
+Poland,62
+Belgium,62
+Austria,61
+Lithuania,61
+Finland,58
+Switzerland,56
+Czechia,54
+Hungary,54
+Romania,50
+Portugal,49
+Brazil,45
+Croatia,45
 Chile,43
+Costa Rica,43
 Slovakia,41
 Spain,40
-Italy,40
+Mexico,39
+Italy,39
 Serbia,38
-Mexico,38
-Bulgaria,34
-Israel,33
-South Africa,33
+Bulgaria,35
+Dominican Republic,34
+South Africa,34
+Israel,32
 United Arab Emirates,32
-Dominican Republic,31
-Argentina,31
-Pakistan,29
+Argentina,32
+Pakistan,31
+Greece,30
 Singapore,29
-Greece,29
-Colombia,28
+Colombia,29
 Morocco,27
 Türkiye,26
 Algeria,25
 Philippines,25
 Venezuela,23
-Peru,21
-Malaysia,21
-Iraq,20
+Hong Kong,21
+Malaysia,20
+Peru,20
 Ecuador,20
-Hong Kong,20
+Iraq,20
 Saudi Arabia,17
+India,16
 Egypt,16
 Russia,15
-India,15
 Bangladesh,13
 Ukraine,13
 Nigeria,11
@@ -63,7 +63,7 @@ Iran,8
 Thailand,8
 Vietnam,7
 South Korea,6
-Japan,1
+Japan,2
 Cocos (Keeling) Islands,0
 Central African Republic,0
 Chad,0
