@@ -1,60 +1,60 @@
 country,interest
 United Kingdom,100
-United States,97
-Netherlands,83
-Australia,82
-Canada,80
-Norway,77
-Ireland,75
-Germany,75
-New Zealand,75
-Denmark,71
+United States,98
+Netherlands,86
+Norway,83
+Canada,82
+Australia,81
+New Zealand,79
+Ireland,78
+Germany,77
 France,70
-Puerto Rico,67
-Sweden,65
-Austria,63
-Lithuania,62
+Puerto Rico,68
+Denmark,68
+Sweden,66
+Poland,64
 Belgium,62
-Poland,61
-Switzerland,56
-Finland,55
-Hungary,55
-Czechia,53
+Austria,61
+Lithuania,61
+Finland,60
+Switzerland,57
+Hungary,56
+Czechia,55
 Romania,52
-Portugal,48
-Croatia,46
+Portugal,51
+Chile,46
+Brazil,45
 Costa Rica,45
-Brazil,44
-Chile,43
+Croatia,45
+Spain,44
+Slovakia,43
 Italy,42
-Spain,42
-Slovakia,40
-Mexico,39
+Mexico,40
 Serbia,37
-Bulgaria,35
-Israel,33
-South Africa,33
+Bulgaria,37
+Dominican Republic,35
+Israel,34
+South Africa,34
+Argentina,33
 United Arab Emirates,32
-Dominican Republic,31
-Argentina,31
 Pakistan,31
-Greece,29
-Singapore,28
-Colombia,28
-Türkiye,26
-Morocco,25
-Philippines,25
-Algeria,24
-Venezuela,23
-Hong Kong,21
-Malaysia,20
-Peru,20
-Ecuador,20
+Singapore,30
+Colombia,30
+Greece,30
+Türkiye,27
+Morocco,27
+Philippines,26
+Algeria,25
+Venezuela,24
+Hong Kong,22
+Malaysia,21
+Peru,21
+Ecuador,21
 Iraq,20
 Saudi Arabia,18
-India,15
+Egypt,16
 Russia,15
-Egypt,15
+India,15
 Bangladesh,13
 Ukraine,13
 Nigeria,11
@@ -63,7 +63,7 @@ Iran,8
 Thailand,8
 Vietnam,7
 South Korea,6
-Japan,1
+Japan,2
 Cocos (Keeling) Islands,0
 Central African Republic,0
 Chad,0
