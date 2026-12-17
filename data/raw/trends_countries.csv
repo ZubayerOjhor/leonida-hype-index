@@ -1,58 +1,58 @@
 country,interest
 United Kingdom,100
-United States,95
-Canada,85
-Netherlands,81
-Australia,79
-Germany,78
-New Zealand,76
-Ireland,76
+United States,97
+Netherlands,83
+Australia,81
+Canada,80
+New Zealand,77
+Ireland,75
+Germany,75
 Norway,75
-Denmark,68
+France,68
 Puerto Rico,68
-France,67
+Denmark,67
 Sweden,66
-Poland,63
-Austria,63
-Belgium,59
-Lithuania,59
-Finland,58
+Poland,61
+Belgium,61
+Austria,61
+Lithuania,58
+Finland,56
 Switzerland,55
-Romania,53
-Hungary,53
 Czechia,53
-Portugal,49
-Costa Rica,44
+Hungary,52
+Romania,52
+Portugal,50
 Brazil,43
 Chile,43
-Spain,43
-Croatia,42
-Slovakia,41
-Italy,41
-Mexico,38
+Costa Rica,42
+Spain,42
+Croatia,41
+Italy,40
+Slovakia,39
+Mexico,37
 Serbia,35
-Bulgaria,35
-Israel,32
-Dominican Republic,32
+Bulgaria,34
 South Africa,32
-Singapore,31
+Dominican Republic,31
 Argentina,31
 United Arab Emirates,31
+Israel,31
 Greece,29
+Singapore,29
 Pakistan,28
 Colombia,28
-Türkiye,26
-Morocco,26
+Türkiye,25
 Philippines,25
+Morocco,25
+Algeria,24
 Venezuela,23
-Algeria,23
 Hong Kong,21
-Malaysia,20
-Peru,20
 Ecuador,20
+Malaysia,20
+Peru,19
 Saudi Arabia,17
+Egypt,16
 Russia,15
-Egypt,15
 India,14
 Ukraine,13
 Bangladesh,12
@@ -60,8 +60,8 @@ Indonesia,11
 Nigeria,11
 Thailand,8
 Iran,8
-Vietnam,7
 South Korea,6
+Vietnam,6
 Japan,1
 Cocos (Keeling) Islands,0
 Congo - Kinshasa,0
