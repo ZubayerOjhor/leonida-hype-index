@@ -1,59 +1,59 @@
 country,interest
 United States,100
-United Kingdom,95
+United Kingdom,99
 Netherlands,84
-Canada,83
-Australia,81
-New Zealand,79
+Canada,82
+New Zealand,80
+Australia,80
 Ireland,78
-Norway,77
-Germany,75
-France,70
-Puerto Rico,70
+Germany,77
+Norway,74
+Puerto Rico,73
 Denmark,69
-Sweden,64
-Austria,62
+France,68
+Sweden,67
+Austria,63
+Lithuania,61
 Poland,61
-Belgium,60
-Lithuania,60
+Belgium,59
 Finland,58
-Switzerland,56
+Switzerland,55
 Czechia,53
-Hungary,52
+Hungary,53
 Romania,52
-Portugal,50
-Costa Rica,45
-Croatia,44
+Portugal,49
+Costa Rica,47
 Brazil,43
+Croatia,43
+Spain,43
 Chile,42
-Spain,42
 Slovakia,41
 Italy,40
-Serbia,37
-Mexico,37
+Mexico,39
+Serbia,35
 Bulgaria,34
-Israel,32
 Dominican Republic,32
 South Africa,32
+Israel,31
 United Arab Emirates,31
 Greece,30
 Argentina,30
-Singapore,28
-Pakistan,28
-Colombia,28
-Türkiye,27
+Singapore,30
+Colombia,29
+Pakistan,27
+Türkiye,26
 Morocco,25
 Philippines,25
+Hong Kong,24
 Algeria,23
-Venezuela,22
-Hong Kong,21
+Venezuela,21
 Malaysia,21
-Peru,19
+Peru,20
 Ecuador,19
-Saudi Arabia,17
+Saudi Arabia,18
 Russia,16
 Egypt,15
-India,15
+India,14
 Ukraine,13
 Bangladesh,12
 Indonesia,11
@@ -61,10 +61,10 @@ Nigeria,11
 Thailand,8
 Iran,8
 Vietnam,7
-South Korea,5
 Japan,1
-Cocos (Keeling) Islands,0
 Congo - Kinshasa,0
+Cocos (Keeling) Islands,0
+Comoros,0
 Central African Republic,0
 Chad,0
 Christmas Island,0
@@ -72,7 +72,7 @@ China,0
 Cameroon,0
 Cape Verde,0
 Caribbean Netherlands,0
-Comoros,0
+Cayman Islands,0
 Bosnia & Herzegovina,0
 British Virgin Islands,0
 Ethiopia,0
@@ -88,7 +88,7 @@ Estonia,0
 El Salvador,0
 Côte d’Ivoire,0
 Djibouti,0
-Cayman Islands,0
+Dominica,0
 Cyprus,0
 Curaçao,0
 Cuba,0
@@ -153,14 +153,14 @@ Gibraltar,0
 Greenland,0
 Grenada,0
 Guadeloupe,0
-Dominica,0
 Nepal,0
-Namibia,0
 Nauru,0
+Namibia,0
+Myanmar (Burma),0
 Mozambique,0
 Montserrat,0
 Montenegro,0
-Myanmar (Burma),0
+Mongolia,0
 Mayotte,0
 Monaco,0
 Moldova,0
@@ -168,7 +168,7 @@ Micronesia,0
 Norfolk Island,0
 Niger,0
 Nicaragua,0
-Mongolia,0
+New Caledonia,0
 Martinique,0
 Marshall Islands,0
 Mauritius,0
@@ -201,22 +201,22 @@ Northern Mariana Islands,0
 Oman,0
 Palau,0
 Palestine,0
-New Caledonia,0
-South Georgia & South Sandwich Islands,0
+South Sudan,0
+South Korea,0
 Sri Lanka,0
 St. Barthélemy,0
 St. Lucia,0
 St. Martin,0
 "St. Helena, Ascension & Tristan da Cunha",0
 St. Kitts & Nevis,0
-South Sudan,0
-Sierra Leone,0
 Sint Maarten,0
+Sierra Leone,0
+Solomon Islands,0
 Slovenia,0
 Somalia,0
-Solomon Islands,0
-Senegal,0
+South Georgia & South Sandwich Islands,0
 Seychelles,0
+Senegal,0
 Taiwan,0
 São Tomé & Príncipe,0
 Syria,0
