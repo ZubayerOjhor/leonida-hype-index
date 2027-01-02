@@ -1,70 +1,70 @@
 country,interest
-United States,100
-United Kingdom,98
-Canada,81
-Netherlands,81
-New Zealand,80
-Australia,80
-Ireland,77
-Germany,74
-Norway,73
-Denmark,69
-France,68
+United Kingdom,100
+United States,97
+Australia,79
+Netherlands,78
+Canada,75
+New Zealand,74
+Germany,72
+Ireland,71
+Norway,70
 Puerto Rico,67
-Sweden,65
-Poland,63
-Belgium,62
-Austria,61
+France,64
+Denmark,63
 Lithuania,61
+Sweden,60
+Austria,59
+Poland,59
+Belgium,58
 Finland,57
-Switzerland,55
-Czechia,53
-Hungary,52
-Portugal,50
+Switzerland,53
+Czechia,51
+Hungary,49
 Romania,49
-Croatia,44
-Costa Rica,44
-Brazil,42
-Chile,42
-Spain,41
-Slovakia,39
-Italy,39
-Mexico,37
-Serbia,35
-Bulgaria,33
+Portugal,45
+Costa Rica,42
+Croatia,41
+Chile,40
+Spain,40
+Brazil,39
+Slovakia,38
+Italy,38
+Mexico,36
 South Africa,32
+Bulgaria,32
+Serbia,32
 Singapore,31
-United Arab Emirates,31
+United Arab Emirates,30
 Dominican Republic,30
-Israel,30
-Argentina,30
-Pakistan,27
-Colombia,27
+Israel,29
+Argentina,29
+Colombia,28
 Greece,27
-Türkiye,25
-Morocco,25
-Algeria,24
+Pakistan,25
 Philippines,24
-Hong Kong,22
+Türkiye,23
+Morocco,23
 Venezuela,21
-Malaysia,21
-Ecuador,19
-Peru,18
-Saudi Arabia,17
+Hong Kong,21
+Algeria,21
+Malaysia,20
+Ecuador,18
+Peru,17
+Saudi Arabia,16
 Russia,15
 Egypt,14
 India,13
-Ukraine,13
-Bangladesh,12
+Ukraine,12
+Bangladesh,11
 Indonesia,10
 Nigeria,10
 Thailand,8
-Iran,8
+Iran,7
 Vietnam,6
-South Korea,5
 Japan,1
-Cocos (Keeling) Islands,0
 Congo - Kinshasa,0
+Cocos (Keeling) Islands,0
+Comoros,0
 Central African Republic,0
 Chad,0
 Christmas Island,0
@@ -72,7 +72,7 @@ China,0
 Cameroon,0
 Cape Verde,0
 Caribbean Netherlands,0
-Comoros,0
+Cayman Islands,0
 Bosnia & Herzegovina,0
 British Virgin Islands,0
 Ethiopia,0
@@ -88,7 +88,7 @@ Estonia,0
 El Salvador,0
 Côte d’Ivoire,0
 Djibouti,0
-Cayman Islands,0
+Dominica,0
 Cyprus,0
 Curaçao,0
 Cuba,0
@@ -153,14 +153,14 @@ Gibraltar,0
 Greenland,0
 Grenada,0
 Guadeloupe,0
-Dominica,0
 Nepal,0
-Namibia,0
 Nauru,0
+Namibia,0
+Myanmar (Burma),0
 Mozambique,0
 Montserrat,0
 Montenegro,0
-Myanmar (Burma),0
+Mongolia,0
 Mayotte,0
 Monaco,0
 Moldova,0
@@ -168,7 +168,7 @@ Micronesia,0
 Norfolk Island,0
 Niger,0
 Nicaragua,0
-Mongolia,0
+New Caledonia,0
 Martinique,0
 Marshall Islands,0
 Mauritius,0
@@ -201,22 +201,22 @@ Northern Mariana Islands,0
 Oman,0
 Palau,0
 Palestine,0
-New Caledonia,0
-South Georgia & South Sandwich Islands,0
+South Sudan,0
+South Korea,0
 Sri Lanka,0
 St. Barthélemy,0
 St. Lucia,0
 St. Martin,0
 "St. Helena, Ascension & Tristan da Cunha",0
 St. Kitts & Nevis,0
-South Sudan,0
-Sierra Leone,0
 Sint Maarten,0
+Sierra Leone,0
+Solomon Islands,0
 Slovenia,0
 Somalia,0
-Solomon Islands,0
-Senegal,0
+South Georgia & South Sandwich Islands,0
 Seychelles,0
+Senegal,0
 Taiwan,0
 São Tomé & Príncipe,0
 Syria,0
